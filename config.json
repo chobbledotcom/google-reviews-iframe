@@ -41,8 +41,8 @@
     "minimum_star_rating": 0,
     "fetch_frequency_days": 7,
     "last_fetched_google": "2026-12-19 14:50:43",
-    "last_fetched_facebook": "2026-12-13 00:48:25",
-    "last_fetched_trustpilot": "2026-12-13 00:48:59",
+    "last_fetched_facebook": "2026-12-20 15:01:43",
+    "last_fetched_trustpilot": "2026-12-20 15:02:05",
     "last_fetched_test-success": "2026-04-16 13:41:55"
   },
   {
@@ -81,7 +81,7 @@
     "fetch_frequency_days": 7,
     "last_fetched_google": "2026-12-19 14:51:14",
     "last_fetched_facebook": "2026-12-19 14:52:20",
-    "last_fetched_trustpilot": "2026-12-13 00:49:08"
+    "last_fetched_trustpilot": "2026-12-20 15:02:16"
   },
   {
     "google_business_id": "ChIJsfWUaN_dakgRDUnAkRzN9Kc",
@@ -102,7 +102,7 @@
     "number_of_reviews": -1,
     "minimum_star_rating": 4,
     "fetch_frequency_days": 7,
-    "last_fetched_google": "2026-12-13 00:47:24"
+    "last_fetched_google": "2026-12-20 15:00:31"
   },
   {
     "google_business_id": "ChIJjb4Jm6V7iEgRtp80bFEWa74",
